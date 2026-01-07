@@ -1,0 +1,29 @@
+/ {
+
+
+    buttons {
+         compatible = "gpio-keys";
+         debounce-interval-ms = <50>;
+         polling-mode;
+
+        button_1: d5 {
+            gpios = <&gpio0 5 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        };
+
+           
+
+    };
+    
+    wifi_ap: wifi_ap {
+		compatible = "espressif,esp32s3-wifi";
+		status = "okay";
+	};
+
+    
+    // leds{
+    //     compatible = "gpio-leds";
+    //     led0: d13 {
+    //         gpios = <&gpio0 19 GPIO_ACTIVE_HIGH>;
+    //     };
+    // };  
+};
